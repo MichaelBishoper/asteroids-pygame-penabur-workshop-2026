@@ -259,4 +259,6 @@ while True:
             shame_text = TextUI(Vector2(SCALED_WIDTH/2.0, SCALED_HEIGHT/1.25), "Wow! You suck.", (255, 255, 255), game_font)
             shame_text.draw(screen)
     
+    
+    # hello test
     pygame.display.update()
